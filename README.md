@@ -17,3 +17,5 @@ An interactive, standalone biology education simulator exploring cellular resili
 ## Scope
 
 This is an original educational computational model, not an experimentally validated physiological simulator, medical device, laboratory protocol, proof of age reversal, or demonstrated preservation of consciousness. Its normalized values, time scales and thresholds are illustrative.
+
+> Educational computational model · Not a validated physiological simulator, medical device, or laboratory protocol. Model time and thresholds are fictional. No real cells are involved.
